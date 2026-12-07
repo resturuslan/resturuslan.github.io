@@ -39,27 +39,35 @@ window.WEDDING_DEFAULTS = {
   "story": [],
   "gallery": [
     {
-      "src": "assets/uploads/516fe9247faf0cf0f115eaae18d4d22521672c44b0d995ff6296caf31b35823a.jpg",
+      "src": "assets/uploads/1.jpeg",
       "alt": "Ilustrasi dekoratif galeri 4"
     },
     {
-      "src": "assets/uploads/d2518503404785d4bd2068eb5f3a91485e752212c022a1191c7e911abd597c2e.jpg",
+      "src": "assets/uploads/2.jpeg",
       "alt": "Ilustrasi dekoratif galeri 5"
     },
     {
-      "src": "assets/uploads/c29d3089f816dcd7dcb01d39270cd7b71ac92c6fa956269d15a0c242e46fbe18.jpg",
+      "src": "assets/uploads/3.jpeg",
       "alt": "Ilustrasi dekoratif galeri 6"
     },
     {
-      "src": "assets/uploads/c0f7238a6e30502519da6618819f07be9246ec4eb979acd9a042aef0c625f51b.jpg",
+      "src": "assets/uploads/4.jpeg",
       "alt": "Foto pernikahan"
     },
     {
-      "src": "assets/uploads/b56ebc0a09ca4ac7f3f6d96cfb000fa7c98289c6e0894bfb56f6413b5d9d6b92.jpg",
+      "src": "assets/uploads/5.jpeg",
       "alt": "Foto pernikahan"
     },
     {
-      "src": "assets/uploads/abb34a5f8ba8a7c787e9a266bfb7c57a0066c35e851d3d5ba83d7c23434f87db.jpg",
+      "src": "assets/uploads/6.jpeg",
+      "alt": "Foto pernikahan"
+    },
+    {
+      "src": "assets/uploads/7.jpeg",
+      "alt": "Foto pernikahan"
+    },
+    {
+      "src": "assets/uploads/8.jpeg",
       "alt": "Foto pernikahan"
     }
   ],
