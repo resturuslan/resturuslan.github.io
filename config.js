@@ -3,7 +3,7 @@ window.WEDDING_DEFAULTS = {
   "weddingDate": "2027-01-02T08:00:00+07:00",
   "timeZone": "Asia/Jakarta",
   "timeZoneLabel": "WIB",
-  "coverPhoto": "assets/cover-restu-ruslan.svg",
+  "coverPhoto": "assets/cover2.svg",
   "bride": {
     "fullName": "Restu Shafira, S.Kom",
     "parents": "Anak kedua dari dua bersaudara, putri dari Bapak Kabul Heri, SE dan Ibu Aan Hasanah, SE.",
